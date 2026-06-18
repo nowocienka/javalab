@@ -1,0 +1,9 @@
+# Skompilowane pliki Javy
+out/
+
+# Pliki konfiguracyjne IntelliJ
+.idea/
+*.iml
+
+# Plik bazy danych
+baza_laboratorium.db
